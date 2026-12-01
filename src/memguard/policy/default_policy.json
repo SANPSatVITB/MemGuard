@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "review_threshold": 35,
+  "quarantine_threshold": 65,
+  "reject_threshold": 92,
+  "drift_threshold": 0.22,
+  "duplicate_similarity_threshold": 0.92,
+  "dominance_share_threshold": 0.35,
+  "low_trust_cutoff": 40,
+  "low_trust_ratio_threshold": 0.5,
+  "probe_alert_count": 3,
+  "reject_on_critical": false,
+  "notes": "baseline"
+}
